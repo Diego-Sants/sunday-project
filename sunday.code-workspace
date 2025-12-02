@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "📱 APP (Flutter)",
+			"path": "frontend"
+		},
+		{
+			"name": "🧠 BACKEND (Python)",
+			"path": "backend"
+		},
+		{
+			"name": "🤖 HARDWARE (Arduino)",
+			"path": "arduino/sunday_firmware"
+		},
+		{
+			"name": "📂 DADOS & DOCS",
+			"path": ".",
+			"exclude": {
+				"frontend": true,
+				"backend": true,
+				"arduino": true,
+				"sunday_firmware": true
+			}
+		}
+	],
+	"settings": {
+		"python.defaultInterpreterPath": "${workspaceFolder:🧠 BACKEND (Python)}/venv/Scripts/python.exe"
+	}
+}
